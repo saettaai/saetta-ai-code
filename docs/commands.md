@@ -14,7 +14,7 @@ Type `/` in a session for the whole list, and `?` in an empty input for the shor
 | `/security-review` | the same, for what an attacker could use |
 | `/mode` | Ask, Auto edit, Plan or Bypass. Shift+Tab switches too. |
 | `/effort` | Quick, Normal, High or Ultra |
-| `/agents` | helpers that read the project side by side |
+| `/agents` | agents that read the project side by side |
 | `/mcp` | your MCP servers |
 | `/preview` | shows a page it made in your browser and loads it anew when it changes |
 | `/phone` | a code to scan: watch and answer from your phone |
@@ -65,7 +65,7 @@ Find out why the tests for $WORDS fail.
 
 Then type `/fix-tests cart`.
 
-## Helpers
+## Agents
 
 ```text
 Use three agents to trace the checkout, its tests and its error messages.
@@ -74,7 +74,7 @@ Use three agents to trace the checkout, its tests and its error messages.
 @security Check how we handle the uploaded files.
 ```
 
-Helpers only read. They report back, and Saetta makes the changes. Your own go in `.saetta/agents/NAME.md`.
+Agents only read. They report back, and Saetta makes the changes. Your own go in `.saetta/agents/NAME.md`.
 
 ## More tools over MCP
 
