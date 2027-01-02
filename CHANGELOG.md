@@ -1,5 +1,15 @@
 # What is new in Saetta AI Code
 
+## 0.9.23
+- In an empty folder Saetta writes the first file within minutes, then goes on at Ultra
+- Skills for mistakes, plans, tests and letters: /skills shows them, and you can add your own
+- On Mac and Linux a task goes on when you close its window, and saettaai -c opens it again
+- When the same step keeps bringing the same answer, Saetta tries another way before it stops
+- saettaai running shows what goes on without a window, and saettaai running stop ends it
+- saettaai "fix the login page" opens a session with that task and stays open
+- A plain wish such as a booking list or a menu also brings the design guide along
+- When winget or Homebrew has put the program there, saettaai update leaves it to them and says so
+
 ## 0.9.22
 - Pages, apps and games: a design guide for each of them, and a closer look at the end
 - Your phone and browser also offer the yes that lasts, in the same words as here
