@@ -49,7 +49,7 @@ No password and no administrator needed. [More about installing, updating and re
 
 ## In your editor
 
-<img src="images/vscode.png" width="820" alt="Saetta AI Code beside a file in VS Code: lines 12 to 14 of cart.js are selected, and it explains what happens with an empty cart">
+<img src="images/undo.gif" width="820" alt="A change to cart.js in VS Code, made by Saetta AI Code and taken back with /undo. A small example project, played a little faster.">
 
 - **VS Code:** [Saetta AI Code in the Marketplace](https://marketplace.visualstudio.com/items?itemName=saettaai.saetta-ai-code)
 - **Zed:** works in the agent panel over the Agent Client Protocol. [The five lines for your settings](docs/editors.md#zed)
@@ -67,4 +67,4 @@ This is the guide to Saetta AI Code and the place to report problems and ask for
 - **About your account or a payment?** Write to [support@saettaai.com](mailto:support@saettaai.com).
 - **A security problem?** Please [tell us by mail](SECURITY.md), not in an issue.
 
-Saetta AI is an independent Australian business, ABN 74 070 375 948. We are not connected with other projects that use the name Saetta.
+We are not connected with other projects that use the name Saetta.
