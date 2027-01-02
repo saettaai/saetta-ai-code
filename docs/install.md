@@ -20,6 +20,12 @@ curl -fsSL https://saettaai.com/code/install.sh | bash
 
 The program goes to `~/.local/bin/saettaai`. You can [read the script](https://saettaai.com/code/install.sh) first. It checks the download against our [checksums](https://saettaai.com/code/SHA256SUMS).
 
+No `curl`? Use this:
+
+```sh
+wget -qO- https://saettaai.com/code/install.sh | bash
+```
+
 ## Windows
 
 In PowerShell:
@@ -29,6 +35,8 @@ irm https://saettaai.com/code/install.ps1 | iex
 ```
 
 The program goes to `%LOCALAPPDATA%\Programs\SaettaAI`. We recommend [Git for Windows](https://git-scm.com/download/win) with it. Without it, commands run in PowerShell and nearly every one asks you first.
+
+If you download the file by hand, Windows may ask before the first start: choose **More info**, then **Run anyway**.
 
 ## Sign in
 
@@ -49,6 +57,8 @@ saettaai config set updates off        # do not ask at all
 ```
 
 `/changelog` in a session shows what is new.
+
+Did you install it when it was called Saetta Code? Type `saetta update`, then `saetta`.
 
 ## Remove it
 
