@@ -43,7 +43,7 @@ If you download the file by hand, Windows may ask before the first start: choose
 Start `saettaai` in a project and press Enter. Your browser opens: check that it shows the same code as your terminal and press Connect.
 
 - No browser on this computer? Open the address on any other device and type the code.
-- On a server or in a pipeline: `saettaai login --paste` takes an API key from your account page.
+- On a server: `saettaai login --paste` takes an API key from your account page.
 
 ## Update
 
