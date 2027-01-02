@@ -33,7 +33,7 @@ Press Enter to sign in, and say what you want done:
 The tests in tests/test_dates.py fail. Find out why and fix it.
 ```
 
-No password and no administrator needed. [More about installing, updating and removing it](docs/install.md).
+No password and no administrator needed. [More about installing, updating and removing it](docs/install.md). [What is new in each version](CHANGELOG.md).
 
 ## What it does
 
