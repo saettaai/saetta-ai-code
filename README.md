@@ -42,7 +42,7 @@ No password and no administrator needed. [More about installing, updating and re
 - **Knows your project.** It reads `SAETTA.md`, or the `AGENTS.md` you already have.
 - **Uses your tools.** MCP servers over HTTP or as a program on your computer, your own commands, and hooks.
 - **Reviews code.** `/review` looks for mistakes in your changes, `/security-review` for what an attacker could use. Both only read.
-- **Thinks as hard as the job needs.** Quick, Normal, High or Ultra. On a big job, Ultra can send helpers that read the project side by side.
+- **Thinks as hard as the job needs.** Quick, Normal, High or Ultra. On a big job, Ultra can send agents that read the project side by side.
 - **Works in scripts.** `saettaai -p "fix the failing test"` does one task and stops, with exit codes and JSON for your pipeline. [Scripts and CI](docs/scripts.md).
 - **Shows on your phone.** `/phone` and `/remote` let you watch a task, answer its questions and write to it from your phone. What goes through is locked between your computer and your device.
 - **Takes over a job.** `saettaai bring` carries on with a conversation that another coding tool left half done.
