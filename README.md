@@ -40,7 +40,7 @@ No password and no administrator needed. [More about installing, updating and re
 - **Shows every change.** `/diff` lists what the last task changed, `/undo` takes it back, `/rewind` goes back to an earlier message with the files as they were.
 - **Asks first.** Four modes: Ask, Auto edit, Plan and Bypass. Shift+Tab switches. [What it asks](docs/permissions.md).
 - **Knows your project.** It reads `SAETTA.md`, or the `AGENTS.md` you already have.
-- **Uses your tools.** MCP servers over HTTP or as a program on your computer, your own commands, and hooks.
+- **Uses your tools.** MCP servers over HTTP or as a program on your computer ([an example: memory with Hindsight](docs/hindsight.md)), your own commands, and hooks.
 - **Reviews code.** `/review` looks for mistakes in your changes, `/security-review` for what an attacker could use. Both only read.
 - **Thinks as hard as the job needs.** Quick, Normal, High or Ultra. On a big job, Ultra can send agents that read the project side by side.
 - **Works in scripts.** `saettaai -p "fix the failing test"` does one task and stops, with exit codes and JSON for your pipeline. [Scripts and CI](docs/scripts.md).

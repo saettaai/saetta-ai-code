@@ -85,3 +85,5 @@ saettaai mcp login notes
 ```
 
 If the service needs a key, `--token-env NOTES_TOKEN` takes it from your environment. Each tool asks the first time you use it.
+
+An example with every step: [memory across sessions with Hindsight](hindsight.md).
