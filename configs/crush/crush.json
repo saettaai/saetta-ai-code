@@ -1,0 +1,20 @@
+{
+  "$schema": "https://charm.land/crush.json",
+  "providers": {
+    "saettaai": {
+      "name": "Saetta AI",
+      "type": "completions",
+      "base_url": "https://saettaai.com/api/v1",
+      "api_key": "$SAETTA_API_KEY",
+      "models": [
+        {
+          "id": "saetta-ai",
+          "name": "Saetta Arc",
+          "context_window": 220000,
+          "default_max_tokens": 32768,
+          "supports_attachments": true
+        }
+      ]
+    }
+  }
+}

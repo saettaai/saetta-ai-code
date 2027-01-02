@@ -54,6 +54,7 @@ No password and no administrator needed. [More about installing, updating and re
 - **VS Code:** [Saetta AI Code in the Marketplace](https://marketplace.visualstudio.com/items?itemName=saettaai.saetta-ai-code)
 - **Zed:** works in the agent panel over the Agent Client Protocol. [The five lines for your settings](docs/editors.md#zed)
 - **Any other editor:** in its terminal.
+- **Another coding tool:** your key also works in Goose, oh-my-pi, Crush and GitHub Copilot CLI. [The settings for each](docs/other-tools.md)
 
 ## What it costs
 

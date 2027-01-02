@@ -1,0 +1,12 @@
+providers:
+  saettaai:
+    baseUrl: https://saettaai.com/api/v1
+    apiKey: SAETTA_API_KEY
+    api: openai-completions
+    models:
+      - id: saetta-ai
+        name: Saetta Arc
+        reasoning: true
+        input: [text, image]
+        contextWindow: 220000
+        maxTokens: 32768

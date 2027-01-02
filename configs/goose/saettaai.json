@@ -1,0 +1,11 @@
+{
+  "name": "saettaai",
+  "engine": "openai",
+  "display_name": "Saetta AI",
+  "description": "Saetta Arc",
+  "api_key_env": "SAETTA_API_KEY",
+  "base_url": "https://saettaai.com/api/v1/chat/completions",
+  "models": [{ "name": "saetta-ai", "context_limit": 220000 }],
+  "supports_streaming": true,
+  "requires_auth": true
+}
