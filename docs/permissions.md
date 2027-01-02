@@ -3,7 +3,7 @@
 ## The four modes
 
 - **Ask** asks before changes, and before commands that do more than look.
-- **Auto edit** edits ordinary project files by itself. Most commands that do more than look still ask. This is the usual start in a project.
+- **Auto edit** edits ordinary project files by itself. Most commands that do more than look still ask. It can also remove a file that it has made itself without asking. Files that usually hold passwords stay closed. This is the usual start in a project.
 - **Plan** only reads, and writes a plan.
 - **Bypass** skips the ordinary questions for this session. Use it only on a copy or in a container.
 
